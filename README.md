@@ -8,7 +8,7 @@ This project was developed primarily as a **hands-on learning experience** to st
 
 Rather than focusing on advanced SEO or production-level e-commerce infrastructure, I focused on understanding React Hooks, component architecture, state management, and how different parts of a modern front-end application work together.
 
-🎬 **Live Demo:** [View VELORA](YOUR_DEPLOYED_URL)
+🎬 **Live Demo:** [View VELORA](https://velora-ecommerce-store-qvnh5yq38-ftmdhns-projects.vercel.app/)
 
 ---
 
