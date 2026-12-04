@@ -14,11 +14,7 @@ Rather than focusing on advanced SEO or production-level e-commerce infrastructu
 
 ## Preview
 
-<!-- Add your project screenshots here -->
-
-<!--
-<img width="1536" alt="VELORA Preview" src="YOUR_SCREENSHOT_URL" />
--->
+<img width="1536" height="1024" alt="Velora Ecommerce Lifestyle Showcase" src="https://github.com/user-attachments/assets/acfb758d-9fea-4e24-bacb-31e7902390f4" />
 
 ## Concept
 
